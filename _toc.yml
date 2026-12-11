@@ -1,0 +1,22 @@
+# Table of contents: https://jupyterbook.org/en/stable/structure/toc.html
+# The chapters follow the order of topics in Thurner, Hanel and Klimek (2018), so each chapter can be read
+# next to the book chapter with the same number, but every title and all content are original.
+format: jb-book
+root: intro
+parts:
+  - caption: "Part I: Foundations"
+    chapters:
+      - file: chapters/ch01_what_makes_a_system_complex
+      - file: chapters/ch02_chance_probability_and_stochastic_processes
+  - caption: "Part II: Scaling and networks"
+    chapters:
+      - file: chapters/ch03_power_laws_and_the_origins_of_scaling
+      - file: chapters/ch04_networks_structure_communities_and_dynamics
+  - caption: "Part III: Evolution and entropy"
+    chapters:
+      - file: chapters/ch05_evolution_innovation_and_combinatorial_change
+      - file: chapters/ch06_entropy_and_information_beyond_equilibrium
+  - caption: "Part IV: Outlook and tools"
+    chapters:
+      - file: chapters/ch07_open_questions_for_complexity_science
+      - file: chapters/ch08_a_mathematical_toolkit
